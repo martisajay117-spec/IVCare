@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">IV Care</string>
+    <string name="app_subtitle">Smart IV Monitoring System</string>
+    <string name="app_tagline">Care. Monitor. Be Alert.</string>
+</resources>

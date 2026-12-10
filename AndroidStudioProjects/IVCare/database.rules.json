@@ -1,0 +1,50 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "users": {
+      "$uid": {
+        ".read": "auth != null",
+        "name": {
+          ".write": "auth != null && ($uid === auth.uid || root.child('users').child(auth.uid).child('role').val() === 'NURSE')"
+        },
+        "email": {
+          ".write": "auth != null && ($uid === auth.uid || root.child('users').child(auth.uid).child('role').val() === 'NURSE')"
+        },
+        "role": {
+          ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'NURSE'"
+        },
+        "assignedPatientId": {
+          ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'NURSE'"
+        },
+        "hospitalName": {
+          ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'NURSE'"
+        }
+      }
+    },
+    "patients": {
+      "$patientId": {
+        ".read": "auth != null && (root.child('users').child(auth.uid).child('role').val() === 'NURSE' || root.child('users').child(auth.uid).child('assignedPatientId').val() === $patientId)",
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'NURSE'"
+      }
+    },
+    "telemetry": {
+      "$deviceId": {
+        ".read": "auth != null",
+        ".write": "auth != null && (root.child('users').child(auth.uid).child('role').val() === 'NURSE' || auth.token.firebase.sign_in_provider === 'custom')"
+      }
+    },
+    "alerts": {
+      "$alertId": {
+        ".read": "auth != null",
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'NURSE'"
+      }
+    },
+    "deviceAssignments": {
+      "$assignmentId": {
+        ".read": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'NURSE'",
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'NURSE'"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ivcare-cloud-functions",
+  "version": "1.0.0",
+  "description": "Firebase Cloud Functions for IV Care Smart IV Monitoring System",
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.0.0",
+    "firebase-functions": "^5.0.0"
+  },
+  "engines": {
+    "node": "18"
+  }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="light_bg">#F4F7FC</color>
+    <color name="primary_blue">#0D52BF</color>
+    <color name="primary_dark_blue">#0A3E92</color>
+    <color name="status_green">#4CAF50</color>
+    <color name="status_orange">#FB8C00</color>
+    <color name="status_red">#E53935</color>
+    <string name="app_name">IV Care</string>
+    <string name="app_subtitle">Smart IV Monitoring System</string>
+    <string name="app_tagline">Care. Monitor. Be Alert.</string>
+    <string name="gcm_defaultSenderId" translatable="false">69028001290</string>
+    <string name="google_api_key" translatable="false">AIzaSyAW-p85dJpZtSyz0PbKnsEMxFJkvsEUzdM</string>
+    <string name="google_app_id" translatable="false">1:69028001290:android:fbc6f7a3839844038011f3</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAW-p85dJpZtSyz0PbKnsEMxFJkvsEUzdM</string>
+    <string name="google_storage_bucket" translatable="false">iv-care-979e0.firebasestorage.app</string>
+    <string name="project_id" translatable="false">iv-care-979e0</string>
+    <style name="Theme.IVCare" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#0D52BF</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

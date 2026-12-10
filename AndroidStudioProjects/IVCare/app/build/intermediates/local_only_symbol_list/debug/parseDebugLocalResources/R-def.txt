@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+color card_bg
+color light_bg
+color primary_blue
+color primary_dark_blue
+color status_green
+color status_orange
+color status_red
+string app_name
+string app_subtitle
+string app_tagline
+string gcm_defaultSenderId
+string google_api_key
+string google_app_id
+string google_crash_reporting_api_key
+string google_storage_bucket
+string project_id
+style Theme.IVCare
